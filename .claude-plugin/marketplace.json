@@ -1,0 +1,14 @@
+{
+  "name": "lehar-eval-guard",
+  "description": "eval-guard: checks ML projects for common evaluation mistakes",
+  "owner": {
+    "name": "Lehar Rathore"
+  },
+  "plugins": [
+    {
+      "name": "eval-guard",
+      "source": "./",
+      "description": "Checks ML projects for leakage before the train/test split, accuracy on imbalanced data, missing baselines and missing uncertainty."
+    }
+  ]
+}

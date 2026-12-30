@@ -1,0 +1,12 @@
+{
+  "name": "eval-guard",
+  "description": "Checks ML projects for common evaluation mistakes: preprocessing fitted before the train/test split, accuracy on imbalanced data, missing baselines and missing uncertainty.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Lehar Rathore",
+    "url": "https://github.com/leharrathore25"
+  },
+  "repository": "https://github.com/leharrathore25/eval-guard",
+  "license": "MIT",
+  "keywords": ["machine-learning", "evaluation", "data-leakage", "metrics"]
+}
